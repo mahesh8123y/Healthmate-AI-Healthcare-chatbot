@@ -1,0 +1,1 @@
+HEALTHMATE is an AI-powered healthcare chatbot built using Python, Machine Learning, and NLP. It provides health-related information using 200,000+ Q&A records, emergency symptom detection, BMI calculation, health tips, and chat history management using TF-IDF and Cosine Similarity.
